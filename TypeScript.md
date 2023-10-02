@@ -13,7 +13,7 @@ ex) 클래스의 접근권 ( private , public , protected등등 )
 - **형의 정의**가 가능하다
 - JS에 없는 기술을 사용할 수 있다.
 
-![Untitled](TypeScript%200c3ca825d71b403694fd0bf1caa0ad7b/Untitled.png)
+![Untitled 1](https://github.com/cheiru94/Study/assets/146077826/bd50588c-760c-41c0-9b5a-98e7ebc08a6d)
 
 TypeScript는 JS로 변환되고 나서 브라우저에서 실행된다
 
@@ -48,12 +48,12 @@ npx create-react-app {プロジェクト名} --template typescript
 - .tsx 가 붙어도 컴포넌트가 없는 경우도 있는데, 이는 JSX가 사용되고 있다는 뜻이다.
 - TypeScript를 사용할 때는 tsconfig.json이라는 파일을 정의한다.
     
-    ![Untitled](TypeScript%200c3ca825d71b403694fd0bf1caa0ad7b/Untitled%201.png)
+    ![Untitled 2](https://github.com/cheiru94/Study/assets/146077826/718f19b8-7fb3-43db-99bc-8e3522c467e5)
     
 - npx create-react-app {プロジェクト名} --template typescript 를 사용하면 
 안에 자동으로 내용을 작성해 준다.
     
-    ![Untitled](TypeScript%200c3ca825d71b403694fd0bf1caa0ad7b/Untitled%202.png)
+    ![Untitled 3](https://github.com/cheiru94/Study/assets/146077826/604eb8d0-a012-450c-92fb-3980d57b1fae)
     
     TypeScript에서 JS를 생성할 때 어떻게 변환할 것인지 설정하는 내용들이다. 
     
